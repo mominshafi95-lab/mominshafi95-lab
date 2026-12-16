@@ -17,5 +17,6 @@ I enjoy turning raw datasets into clear, actionable business insights using SQL,
 
 📫 Connect With Me
 
+• Email: momin.shafi95@gmail.com
 • LinkedIn: linkedin.com/in/shiraz-shafi-momin-913072247
 • Location: Bhiwandi / Mumbai Metropolitan Region, Maharashtra, India
