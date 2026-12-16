@@ -1,16 +1,21 @@
-## Hi there 👋
+Hi there, I'm Shiraz Shafi Momin 👋
 
-<!--
-**mominshafi95-lab/mominshafi95-lab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Engineering Graduate | Aspiring Data Analyst | Python & Machine Learning
+I enjoy turning raw datasets into clear, actionable business insights using SQL, Python, Power BI, and Excel.
 
-Here are some ideas to get you started:
+🛠️ Technical Toolkit
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+• Languages & Querying: Python (Pandas, NumPy, Matplotlib, Scikit-learn), SQL
+• BI & Spreadsheets: Microsoft Power BI (DAX, Power Query), Advanced Excel
+• Research & Simulation: IBM Qiskit Aer, Exploratory Data Analysis (EDA), Statistical Modeling
+
+📌 Featured Work
+
+• 📊 E-commerce Profitability Analysis: End-to-end profitability and discount-impact analysis built with Python, SQL, and Power BI.
+• 🧩 Customer Retention & RFM Segmentation: Cohort retention tracking and RFM customer tiering pipeline using Python, SQL, and Power BI.
+• ⚛️ Adaptive BB84 QKD Simulator: Quantum Key Distribution simulation framework presented at IEEE ACROSET 2026.
+
+📫 Connect With Me
+
+• LinkedIn: linkedin.com/in/shiraz-shafi-momin-913072247
+• Location: Bhiwandi / Mumbai Metropolitan Region, Maharashtra, India
